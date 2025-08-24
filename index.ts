@@ -10,5 +10,5 @@
 
 
 export default class Pixify {
-    private imageSrc: ImageBitmap | null = null;
+
 }
