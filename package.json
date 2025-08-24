@@ -1,0 +1,43 @@
+{
+  "name": "@pbrgld/loggify",
+  "description": "Pixify is a lightweight and modern image processing toolkit for Bun.js and Node.js. Resize, crop, compress, and convert images (JPEG, PNG, WebP, AVIF) natively with built-in optimization tools.",
+  "license": "MIT",
+  "version": "0.0.0",
+  "module": "dist/index.js",
+  "author": {
+    "name": "Paul Bergold",
+    "email": "paul@bergold.online",
+    "url": "https://github.com/pbrgld"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "github",
+    "url": "git+https://github.com/pbrgld/pixify.git"
+  },
+  "keywords": [
+    "image",
+    "typescript",
+    "bun.js"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "bun --bun --watch --no-clear-screen run ./development.ts",
+    "prebuild": "rimraf dist",
+    "build": "tsc",
+    "publish-dry-run": "bun run build && npm pack -dry-run",
+    "publish-npm": "bun run build && npm publish --access=public"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "rimraf": "^6.0.1",
+    "typescript": "^5"
+  },
+  "peerDependencies": {},
+  "dependencies": {
+    "@pbrgld/loggify": "^0.5.1"
+  }
+}
